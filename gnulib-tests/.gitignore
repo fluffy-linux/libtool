@@ -1,0 +1,10 @@
+/Makefile.am
+/init.sh
+/test-all-shells.sh
+/test-funclib-quote.sh
+/test-init.sh
+/test-option-parser-helper
+/test-option-parser.sh
+/test-update-copyright.sh
+/test-vc-list-files-cvs.sh
+/test-vc-list-files-git.sh
